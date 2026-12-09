@@ -1,0 +1,20 @@
+
+{
+  "name": "Kas Pengajian AL Hikmah",
+  "short_name": "Kas AL Hikmah",
+  "description": "Aplikasi Keuangan Pengajian AL Hikmah",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0fdf4",
+  "theme_color": "#14532d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
