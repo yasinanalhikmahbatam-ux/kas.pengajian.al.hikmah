@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14532d">
+  <meta name="description" content="Aplikasi Kas Pengajian AL Hikmah">
+  <title>Kas Pengajian AL Hikmah</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0fdf4;
+      color: #14532d;
+    }
+    header {
+      background: #14532d;
+      color: white;
+      padding: 14px;
+      text-align: center;
+    }
+    header h2 { margin: 4px 0; }
+    main {
+      padding: 14px;
+      text-align: center;
+    }
+    .app {
+      width: 100%;
+      height: calc(100dvh - 100px);
+      min-height: 500px;
+      border: 0;
+      border-radius: 12px;
+      background: white;
+    }
+    .buka {
+      display: inline-block;
+      margin: 12px;
+      padding: 12px 20px;
+      border-radius: 8px;
+      background: #166534;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    #pesan {
+      font-size: 13px;
+      color: #555;
+      margin: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Kas Pengajian AL Hikmah</h2>
+    <div>Aplikasi Keuangan Pengajian</div>
+  </header>
+
+  <main>
+    <div id="pesan">Memuat aplikasi...</div>
+    <iframe
+      class="app"
+      src="https://script.google.com/macros/s/AKfycbzr2PWlsgsgDSDeM9LDxE0LYv4IVVty7rDsG0ngqn_rxarP2bO2QTA64VteohXGe0tc/exec"
+      allow="clipboard-read; clipboard-write"
+      referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+    <a class="buka"
+       href="https://script.google.com/macros/s/AKfycbzr2PWlsgsgDSDeM9LDxE0LYv4IVVty7rDsG0ngqn_rxarP2bO2QTA64VteohXGe0tc/exec"
+       target="_blank" rel="noopener">
+       Buka Aplikasi Terpisah
+    </a>
+  </main>
+
+  <script>
+    document.getElementById("pesan").textContent =
+      "Jika aplikasi tidak tampil, gunakan tombol Buka Aplikasi Terpisah.";
+
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+          .catch(error => console.log("Service Worker:", error));
+      });
+    }
+  </script>
+</body>
+</html>
