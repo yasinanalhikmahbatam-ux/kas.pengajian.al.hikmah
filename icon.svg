@@ -1,0 +1,8 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#14532d"/>
+  <circle cx="256" cy="256" r="175" fill="#ffffff"/>
+  <path d="M256 95 L282 175 L367 175 L298 225 L324 307 L256 258 L188 307 L214 225 L145 175 L230 175 Z" fill="#d4a017"/>
+  <text x="256" y="365" font-size="52" font-weight="bold" text-anchor="middle" fill="#14532d">AL</text>
+  <text x="256" y="405" font-size="22" text-anchor="middle" fill="#14532d">HIKMAH</text>
+</svg>
